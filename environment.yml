@@ -1,0 +1,20 @@
+name: tfm-residuos-manabi
+channels:
+  - defaults
+dependencies:
+  - python=3.13.9
+  - ipython=9.7.0
+  - joblib=1.5.2
+  - jupyter=1.1.1
+  - matplotlib=3.10.6
+  - numpy=2.3.5
+  - openpyxl=3.1.5
+  - pandas=2.3.3
+  - pillow=12.0.0
+  - psutil=7.0.0
+  - scikit-learn=1.7.2
+  - scipy=1.16.3
+  - pip
+  - pip:
+      - shap==0.54.1
+      - xgboost==3.4.1
